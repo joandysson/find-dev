@@ -1,12 +1,11 @@
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
-
 ## Available Scripts
 
-In the project directory, you can run:
+Use Node.js 22.12+ (22 LTS), 24 LTS, or 26+.
 
-### `npm install`
-> install dependeces of project
+- `npm ci`: install the locked dependencies.
+- `npm start`: run the Vite development server at http://localhost:3000 (override with HOST and PORT).
+- `npm run build`: create the static production bundle in `build/`.
+- `npm test`: run the Vitest suite once.
+- `npm run preview`: preview the production build locally.
 
-### `npm start`
-> Runs the app in the development mode.<br />
-> Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+The application still uses the existing backend API at http://localhost:3333.
